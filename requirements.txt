@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+langgraph
+langchain-groq
+chromadb
+sentence-transformers
+python-dotenv
+openai
+pydantic
